@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="banner.jpg" width="100%" />
+<img src="banner1.png" width="100%" />
 <a href="https://github.com/aditya175-cyber">
   <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=3000&pause=900&color=2563EB&center=true&vCenter=true&width=520&lines=Building+modern+apps;Exploring+AI+%26+smart+systems;Designing+clean+interfaces" alt="Typing SVG" />
 </a>
