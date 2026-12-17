@@ -1,89 +1,117 @@
-<!-- Ganti "Kaitokuroba" dengan username GitHub kamu jika berbeda -->
-<!-- Letakkan file assets/pixel-game.svg di repo yang sama (folder assets) -->
-
 <div align="center">
 
-<img src="assets/pixel-game.svg" alt="Pixel Runner - Aditya Pratama" width="100%" />
+# Aditya Pratama
 
-<a href="https://github.com/Kaitokuroba">
-  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=3000&pause=900&color=FFCD75&center=true&vCenter=true&width=700&lines=HELLO%2C+PLAYER!;I'M+ADITYA+PRATAMA;STUDENT+%7C+DEVELOPER+%7C+DESIGNER;LOADING+NEW+SKILLS..." alt="Typing SVG" />
+**Informatics Student · App Developer · UI/UX Enthusiast**
+
+<a href="https://github.com/aditya175-cyber">
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=3000&pause=900&color=2563EB&center=true&vCenter=true&width=520&lines=Building+modern+apps;Exploring+AI+%26+smart+systems;Designing+clean+interfaces" alt="Typing SVG" />
 </a>
 
-![HP](https://img.shields.io/badge/HP-%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88-b13e53?style=for-the-badge&labelColor=1a1c2c)
-![XP](https://img.shields.io/badge/XP-LEVELING_UP-38b764?style=for-the-badge&labelColor=1a1c2c)
-![MODE](https://img.shields.io/badge/MODE-LEARNING-41a6f6?style=for-the-badge&labelColor=1a1c2c)
+![Followers](https://img.shields.io/github/followers/aditya175-cyber?style=flat-square&color=2563eb&labelColor=ffffff)
+![Repos](https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/aditya175-cyber&query=$.public_repos&label=Repos&style=flat-square&color=2563eb&labelColor=ffffff)
+![Profile Views](https://komarev.com/ghpvc/?username=aditya175-cyber&style=flat-square&color=2563eb&label=Views)
 
 </div>
 
-<br>
+---
 
-## 🎮 PLAYER 1 STATS
+## About
 
-```text
-╔══════════════════════════════════════════╗
-║  NAME   : Aditya Pratama                 ║
-║  ALIAS  : Kaitokuroba                    ║
-║  CLASS  : Informatics Student            ║
-║  FOCUS  : App Dev • AI • UI/UX Design    ║
-║  TRAITS : Consistent • Adaptive • Curious║
-╚══════════════════════════════════════════╝
- CODE  ████████░░  80%
- DESIGN███████░░░  70%
- AI    █████░░░░░  50%
-```
+I enjoy turning ideas into clean, modern, and useful apps. My interests sit between **code** and **design**: app development, AI, UI/UX, graphic design, and multimedia. I learn consistently, adapt quickly, and like trying new things.
 
-## 🎒 INVENTORY
+## Tech Stack
+
+![Java](https://img.shields.io/badge/Java-2563eb?style=flat-square&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C++-2563eb?style=flat-square&logo=cplusplus&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-2563eb?style=flat-square&logo=csharp&logoColor=white)
+![Python](https://img.shields.io/badge/Python-2563eb?style=flat-square&logo=python&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-2563eb?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-2563eb?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-2563eb?style=flat-square&logo=javascript&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-2563eb?style=flat-square&logo=figma&logoColor=white)
+![Git](https://img.shields.io/badge/Git-2563eb?style=flat-square&logo=git&logoColor=white)
+
+---
+
+## Featured Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### Nexo — Windows Dynamic Island
+A matte-black Dynamic Island for Windows 10/11 with a vertical/horizontal dock, wallpaper & device theming, media controls, and AMD Adrenalin gaming sync.
+
+`C# WPF` `.NET 8` `Python` `WebSocket`
+
+[View repository →](https://github.com/aditya175-cyber/Nexo_App)
+
+</td>
+<td width="50%" valign="top">
+
+### Vaulta
+One of my best projects.
+
+<!-- Isi deskripsi singkat Vaulta di sini, misalnya fungsi utama dan teknologi yang dipakai -->
+
+[View repository →](https://github.com/aditya175-cyber/Vaulta)
+
+</td>
+</tr>
+</table>
 
 <div align="center">
 
-![Java](https://img.shields.io/badge/Java-1a1c2c?style=for-the-badge&logo=openjdk&logoColor=ef7d57)
-![C++](https://img.shields.io/badge/C++-1a1c2c?style=for-the-badge&logo=cplusplus&logoColor=41a6f6)
-![HTML5](https://img.shields.io/badge/HTML5-1a1c2c?style=for-the-badge&logo=html5&logoColor=ef7d57)
-![CSS3](https://img.shields.io/badge/CSS3-1a1c2c?style=for-the-badge&logo=css3&logoColor=41a6f6)
-![JavaScript](https://img.shields.io/badge/JavaScript-1a1c2c?style=for-the-badge&logo=javascript&logoColor=ffcd75)
-![Figma](https://img.shields.io/badge/Figma-1a1c2c?style=for-the-badge&logo=figma&logoColor=b13e53)
-![Git](https://img.shields.io/badge/Git-1a1c2c?style=for-the-badge&logo=git&logoColor=ef7d57)
+<a href="https://github.com/aditya175-cyber/Vaulta">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=aditya175-cyber&repo=Vaulta&bg_color=ffffff&title_color=2563eb&icon_color=2563eb&text_color=334155&border_color=dbeafe" />
+</a>
+<a href="https://github.com/aditya175-cyber/Nexo_App">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=aditya175-cyber&repo=Nexo_App&bg_color=ffffff&title_color=2563eb&icon_color=2563eb&text_color=334155&border_color=dbeafe" />
+</a>
 
 </div>
 
-## 📜 QUEST LOG
-
-- [x] Learn the basics: Java, C++, HTML, CSS, JavaScript
-- [ ] Build modern apps with clean UI
-- [ ] Explore AI and smart systems
-- [ ] Master UI/UX, graphic design, and multimedia
-- [ ] Ship more projects to GitHub
-
-## 🏆 ACHIEVEMENTS
-
-| Badge | Title | Status |
-|:-----:|-------|:------:|
-| 🌱 | Never Stop Learning | Unlocked |
-| 🎨 | Pixel-Perfect Designer | In progress |
-| 🤖 | AI Explorer | In progress |
-| 🚀 | Project Shipper | In progress |
-
-## 📊 SCOREBOARD
+### Nexo Preview
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Kaitokuroba&show_icons=true&hide_border=true&bg_color=1a1c2c&title_color=ffcd75&icon_color=41a6f6&text_color=f4f4f4" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kaitokuroba&layout=compact&hide_border=true&bg_color=1a1c2c&title_color=ffcd75&text_color=f4f4f4" />
+<img src="https://raw.githubusercontent.com/aditya175-cyber/Nexo_App/main/beranda.png" width="48%" />
+<img src="https://raw.githubusercontent.com/aditya175-cyber/Nexo_App/main/music.png" width="22%" />
 
 </div>
 
-## 💬 CONTINUE?
+---
+
+## GitHub Stats
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-Kaitokuroba-1a1c2c?style=for-the-badge&logo=github&logoColor=ffcd75)](https://github.com/Kaitokuroba)
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=aditya175-cyber&show_icons=true&hide_border=false&bg_color=ffffff&title_color=2563eb&icon_color=2563eb&text_color=334155&border_color=dbeafe" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aditya175-cyber&layout=compact&bg_color=ffffff&title_color=2563eb&text_color=334155&border_color=dbeafe" />
+
+</div>
+
+## Contribution Graph
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=aditya175-cyber&bg_color=ffffff&color=2563eb&line=2563eb&point=1e3a8a&area=true&area_color=bfdbfe&hide_border=true&title_color=2563eb" width="100%" />
+
+</div>
+
+---
+
+<div align="center">
+
+### Let's Connect
+
+[![GitHub](https://img.shields.io/badge/GitHub-aditya175--cyber-2563eb?style=flat-square&logo=github&logoColor=white)](https://github.com/aditya175-cyber)
 <!-- Tambahkan kontak lain, contoh:
-[![Instagram](https://img.shields.io/badge/Instagram-username-1a1c2c?style=for-the-badge&logo=instagram&logoColor=b13e53)](https://instagram.com/username)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-name-1a1c2c?style=for-the-badge&logo=linkedin&logoColor=41a6f6)](https://linkedin.com/in/username)
+[![Instagram](https://img.shields.io/badge/Instagram-username-2563eb?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/username)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-name-2563eb?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/username)
 -->
 
-<br>
-
-`▶ INSERT COIN TO CONTINUE ◀`
+<sub>Simple code. Clean design. Always learning.</sub>
 
 </div>
