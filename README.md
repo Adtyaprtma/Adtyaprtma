@@ -4,7 +4,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,30&height=220&section=header&text=KAITOKUROBA&fontSize=60&fontColor=00fff7&fontAlignY=40&desc=//%20NEURAL%20LINK%20ESTABLISHED&descSize=18&descColor=ff00ff&descAlignY=62" width="100%" />
 
-<a href="https://github.com/Kaitokuroba">
+<a href="https://github.com/aditya175-cyber">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=800&color=00FFF7&center=true&vCenter=true&width=600&lines=%3E+booting+system...;%3E+Student+%7C+Developer+%7C+Designer;%3E+Building+the+future%2C+one+line+at+a+time." alt="Typing SVG" />
 </a>
 
@@ -20,7 +20,7 @@
 
 ```text
 ┌──────────────────────────────────────────────┐
-│  NAME     : Kaitokuroba                      │
+│  NAME     : aditya pratama                      │
 │  ROLE     : Informatics Student              │
 │  FOCUS    : App Dev • AI • UI/UX Design      │
 │  TRAITS   : Consistent • Adaptive • Curious  │
