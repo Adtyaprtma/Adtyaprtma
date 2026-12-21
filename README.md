@@ -1,13 +1,13 @@
 <div align="center">
 
 <img src="banner1.png" width="100%" />
-<a href="https://github.com/aditya175-cyber">
+<a href="https://github.com/adtyaprtma">
   <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=3000&pause=900&color=2563EB&center=true&vCenter=true&width=520&lines=Building+modern+apps;Exploring+AI+%26+smart+systems;Designing+clean+interfaces" alt="Typing SVG" />
 </a>
 
-![Followers](https://img.shields.io/github/followers/aditya175-cyber?style=flat-square&color=2563eb&labelColor=ffffff)
-![Repos](https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/aditya175-cyber&query=$.public_repos&label=Repos&style=flat-square&color=2563eb&labelColor=ffffff)
-![Profile Views](https://komarev.com/ghpvc/?username=aditya175-cyber&style=flat-square&color=2563eb&label=Views)
+![Followers](https://img.shields.io/github/followers/adtyaprtma?style=flat-square&color=2563eb&labelColor=ffffff)
+![Repos](https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/adtyaprtma&query=$.public_repos&label=Repos&style=flat-square&color=2563eb&labelColor=ffffff)
+![Profile Views](https://komarev.com/ghpvc/?username=adtyaprtma&style=flat-square&color=2563eb&label=Views)
 
 </div>
 
@@ -42,7 +42,7 @@ A matte-black Dynamic Island for Windows 10/11 with a vertical/horizontal dock, 
 
 `C# WPF` `.NET 8` `Python` `WebSocket`
 
-[View repository →](https://github.com/aditya175-cyber/Nexo_App)
+[View repository →](https://github.com/adtyaprtma/Nexo_App)
 
 </td>
 <td width="50%" valign="top">
@@ -52,7 +52,7 @@ One of my best projects.
 
 <!-- Isi deskripsi singkat Vaulta di sini, misalnya fungsi utama dan teknologi yang dipakai -->
 
-[View repository →](https://github.com/aditya175-cyber/Vaulta)
+[View repository →](https://github.com/adtyaprtma/Vaulta)
 
 </td>
 </tr>
@@ -60,11 +60,11 @@ One of my best projects.
 
 <div align="center">
 
-<a href="https://github.com/aditya175-cyber/Vaulta">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=aditya175-cyber&repo=Vaulta&bg_color=ffffff&title_color=2563eb&icon_color=2563eb&text_color=334155&border_color=dbeafe" />
+<a href="https://github.com/adtyaprtma/Vaulta">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=adtyaprtma&repo=Vaulta&bg_color=ffffff&title_color=2563eb&icon_color=2563eb&text_color=334155&border_color=dbeafe" />
 </a>
-<a href="https://github.com/aditya175-cyber/Nexo_App">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=aditya175-cyber&repo=Nexo_App&bg_color=ffffff&title_color=2563eb&icon_color=2563eb&text_color=334155&border_color=dbeafe" />
+<a href="https://github.com/adtyaprtma/Nexo_App">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=adtyaprtmar&repo=Nexo_App&bg_color=ffffff&title_color=2563eb&icon_color=2563eb&text_color=334155&border_color=dbeafe" />
 </a>
 
 </div>
@@ -73,8 +73,8 @@ One of my best projects.
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/aditya175-cyber/Nexo_App/main/beranda.png" width="48%" />
-<img src="https://raw.githubusercontent.com/aditya175-cyber/Nexo_App/main/music.png" width="22%" />
+<img src="https://raw.githubusercontent.com/adtyaprtma/Nexo_App/main/beranda.png" width="48%" />
+<img src="https://raw.githubusercontent.com/adtyaprtma/Nexo_App/main/music.png" width="22%" />
 
 </div>
 
@@ -84,8 +84,8 @@ One of my best projects.
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=aditya175-cyber&show_icons=true&hide_border=false&bg_color=ffffff&title_color=2563eb&icon_color=2563eb&text_color=334155&border_color=dbeafe" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aditya175-cyber&layout=compact&bg_color=ffffff&title_color=2563eb&text_color=334155&border_color=dbeafe" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=adtyaprtma&show_icons=true&hide_border=false&bg_color=ffffff&title_color=2563eb&icon_color=2563eb&text_color=334155&border_color=dbeafe" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=adtyaprtma&layout=compact&bg_color=ffffff&title_color=2563eb&text_color=334155&border_color=dbeafe" />
 
 </div>
 
@@ -93,7 +93,7 @@ One of my best projects.
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=aditya175-cyber&bg_color=ffffff&color=2563eb&line=2563eb&point=1e3a8a&area=true&area_color=bfdbfe&hide_border=true&title_color=2563eb" width="100%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=adtyaprtma&bg_color=ffffff&color=2563eb&line=2563eb&point=1e3a8a&area=true&area_color=bfdbfe&hide_border=true&title_color=2563eb" width="100%" />
 
 </div>
 
@@ -103,7 +103,7 @@ One of my best projects.
 
 ### Let's Connect
 
-[![GitHub](https://img.shields.io/badge/GitHub-aditya175--cyber-2563eb?style=flat-square&logo=github&logoColor=white)](https://github.com/aditya175-cyber)
+[![GitHub](https://img.shields.io/badge/GitHub-adtyaprtma-2563eb?style=flat-square&logo=github&logoColor=white)](https://github.com/adtyaprtma)
 <!-- Tambahkan kontak lain, contoh:
 [![Instagram](https://img.shields.io/badge/Instagram-username-2563eb?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/username)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-name-2563eb?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/username)
