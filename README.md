@@ -105,7 +105,7 @@ One of my best projects.
 
 [![GitHub](https://img.shields.io/badge/GitHub-adtyaprtma-2563eb?style=flat-square&logo=github&logoColor=white)](https://github.com/adtyaprtma)
 <!-- Tambahkan kontak lain, contoh:
-[![Instagram](https://img.shields.io/badge/Instagram-username-2563eb?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/username)
+[![Instagram](https://img.shields.io/badge/Instagram-username-2563eb?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/4dtyprtmaaa)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-name-2563eb?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/username)
 -->
 
